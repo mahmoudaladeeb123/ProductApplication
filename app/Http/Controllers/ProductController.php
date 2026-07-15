@@ -67,7 +67,7 @@ class ProductController extends Controller
         $product->update([
             'name' => $request->name,
             'price' => $request->price,
-            'quantity' => $request->quantity
+            'quantity' => $request->quantity 
         ]);
 
         return redirect()
